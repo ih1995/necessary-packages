@@ -28,7 +28,7 @@ echo -e "[>] This script install : "
 echo -e "[>]     VMware-Workstation-Full-17.5.2 | From digiboy website"
 echo -e "[>]     google-chrome latest version   | From google servers"
 echo -e "[>]     drawio version 29.0.3          | From github"
-echo -e "[>]     v2rayN latest version          | From github"
+echo -e "[>]     v2rayN 7.16.8 version          | From github"
 echo -e "[>]     special vimrc                  | From github (https://github.com/tbhaskar78/vimrc)"
 echo -e "[>] ------------------------------------------------------------------------------------------ [<]"
 
