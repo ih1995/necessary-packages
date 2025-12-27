@@ -6,6 +6,16 @@
 # necessary-packages v2
 # ------------------------------------------------------------------ #
 
+# check os version
+grep -i ubuntu /etc/os-release &> /dev/null
+if [ "$?" != "0" ] ; then
+    # print msg on terminal
+    echo -e "[>] Error: Just use this script on Gnu/Linux Ubuntu"
+
+    # exit from program
+    exit 1
+fi
+
 # update package headers
 apt-get update
 
