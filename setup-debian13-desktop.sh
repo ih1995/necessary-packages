@@ -9,7 +9,8 @@
 # static variables
 install_chrome='yes'
 install_drawio='yes'
-install_vnware_workstation='yes'
+install_vn='yes'
+install_vmware_workstation='yes'
 install_vimrc='yes'
 
 # static variable
@@ -109,7 +110,7 @@ if [ "$install_drawio" = "yes" ] ; then
 fi
 
 # v2rayN installation section
-if [ "$install_drawio" = "yes" ] ; then
+if [ "$install_vn" = "yes" ] ; then
 
     # download v2rayN
     aria2c -x 12 "$vn_link"
@@ -119,7 +120,7 @@ if [ "$install_drawio" = "yes" ] ; then
 fi
 
 # VMware Workstation installation section
-if [ "$install_vnware_workstation" = "yes" ] ; then
+if [ "$install_vmware_workstation" = "yes" ] ; then
 
     # download VMware Workstation
     aria2c -x 12 "$vw_link"
