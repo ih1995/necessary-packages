@@ -84,7 +84,11 @@ apt-get install -y git \
     rdate \
     rdesktop \
     build-essential \
-    gcc
+    gcc \
+    wireshark \
+    remmina \
+    xsensors \
+    cpupower-gui
 
 # install kernel headers package
 apt-get install -y linux-headers-$(uname -r)
