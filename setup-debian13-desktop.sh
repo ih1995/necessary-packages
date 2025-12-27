@@ -31,6 +31,8 @@ echo -e "[>]     drawio version 29.0.3          | From github"
 echo -e "[>]     v2rayN 7.16.8 version          | From github"
 echo -e "[>]     special vimrc                  | From github (https://github.com/tbhaskar78/vimrc)"
 echo -e "[>] ------------------------------------------------------------------------------------------ [<]"
+echo -e  "[>] You can edit some variables from source code"
+echo -en "[>] Press enter to continue " ; read q
 
 # check os version
 grep trixie /etc/os-release &> /dev/null
