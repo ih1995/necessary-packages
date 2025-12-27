@@ -64,26 +64,26 @@ apt-get clean
 
 # install some packages
 apt-get install -y git \
-vim \
-net-tools \
-vlc \
-ethstatus \
-curl \
-wget \
-aria2 \
-htop \
-iotop \
-tmux \
-keepassx \
-p7zip-full \
-gparted \
-konqueror \
-kolourpaint \
-dnsutils \
-rdate \
-rdesktop \
-build-essential \
-gcc
+    vim \
+    net-tools \
+    vlc \
+    ethstatus \
+    curl \
+    wget \
+    aria2 \
+    htop \
+    iotop \
+    tmux \
+    keepassx \
+    p7zip-full \
+    gparted \
+    konqueror \
+    kolourpaint \
+    dnsutils \
+    rdate \
+    rdesktop \
+    build-essential \
+    gcc
 
 # install kernel headers package
 apt-get install -y linux-headers-$(uname -r)
